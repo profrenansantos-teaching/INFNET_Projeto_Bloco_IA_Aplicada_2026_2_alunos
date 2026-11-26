@@ -1,0 +1,3 @@
+# As conversas que o passo 5 grava (PERSISTIR = True): texto de quem testou — não vai ao Git.
+conversas_passo05/
+__pycache__/

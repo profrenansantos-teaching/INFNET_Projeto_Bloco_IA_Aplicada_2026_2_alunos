@@ -37,6 +37,8 @@ forma de ver a progressão.
 | **12** | [bloco-06/aula-12/](bloco-06/aula-12/) | Quem recebe, valida (FastAPI: POST, validação, routers, o painel como cliente) | 6 | TP4 |
 | **13–14** | [bloco-07/aula-13-14/](bloco-07/aula-13-14/) · [aula-13/](bloco-07/aula-13/) · [aula-14/](bloco-07/aula-14/) | Quem responde, promete; quem falha, explica (FastAPI: response models e exceções HTTP) | 7 | TP4 |
 | **15–16** | [bloco-08/aula-15-16/](bloco-08/aula-15-16/) · [aula-15/](bloco-08/aula-15/) · [aula-16/](bloco-08/aula-16/) | Quem escolhe, mede; quem pesa, carrega uma vez (o modelo LLM: escolher medindo e integrar com FastAPI) | 8 | TP4 |
+| **17–18** | [bloco-09/aula-17-18/](bloco-09/aula-17-18/) · [aula-17/](bloco-09/aula-17/) · [aula-18/](bloco-09/aula-18/) | Quem conversa, lembra; quem lembra, escolhe o que lembrar (memória conversacional) | 9 | TP5 |
+| **19–20** | [bloco-10/aula-19-20/](bloco-10/aula-19-20/) · [aula-19/](bloco-10/aula-19/) · [aula-20/](bloco-10/aula-20/) | Quem resume, decide o que fica; quem age, presta contas (sumarização e agentes com LLMs) | 10 | TP5 |
 
 > As aulas 1 e 2 têm uma **versão paralela para Google Colab** (pastas `-colab`): o mesmo conteúdo,
 > com a parte de dados rodando no navegador, sem instalar nada. O **app Streamlit** continua local.
@@ -95,6 +97,11 @@ uvicorn api.main:app --reload            # e abra http://127.0.0.1:8000/docs
 A partir da Aula 15, o `requirements-api.txt` traz também o **modelo de linguagem** (`transformers`, `torch`), e os pesos
 dos modelos são baixados **uma vez**, com internet. A API com o modelo sobe **sem** `--reload`. Os tamanhos, a memória e os
 comandos estão no [README do Bloco 8](bloco-08/README.md).
+
+A partir da Aula 17, o painel conversa com um modelo: o local, da Etapa 8, ou um **gratuito**, pela API do OpenRouter.
+Para o gratuito, a chave vai em `OPENROUTER_API_KEY` ou num `.env` na pasta do demo (copie o `.env.example`) — **nunca**
+no código nem no Git. Sem chave, nada quebra: o motor local responde. Os detalhes estão no
+[README do Bloco 9](bloco-09/README.md).
 
 ---
 
