@@ -3,8 +3,8 @@
 
 **Competência 5:** utilizar Prompt Engineering e LLMs na criação de apps inteligentes.
 
-As duas aulas desta etapa couberam em **um encontro** (26/11), depois da entrega do TP5. Por isso o bloco tem três
-pastas — comece pela primeira:
+As duas aulas desta etapa foram dadas com o material da **versão compacta** (em 26/11 e 03/12), depois da entrega do TP5.
+Por isso o bloco tem três pastas — comece pela primeira:
 
 | Pasta | Subcomp. | Tema | O que tem |
 |-------|:--------:|------|-----------|
